@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I am Abinaya
 
-<!--
-**AbinayaGovindarajan/AbinayaGovindarajan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Biomedical Engineering graduate learning Java full stack development at FITA Academy. I like building things that connect healthcare and software, and I am looking for an entry-level role in software development, including health-tech.
 
-Here are some ideas to get you started:
+## What I am working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+BioAsset, a web app for a hospital BME department to track calibration and service dates of medical equipment, so nothing is missed before NABH / JCI inspections.
+
+- Backend: https://github.com/AbinayaGovindarajan/bioasset-backend (Java, Spring Boot, MySQL)
+- Frontend: https://github.com/AbinayaGovindarajan/bioasset-frontend (HTML, CSS, JavaScript)
+
+## Skills
+
+- Java, Spring Boot, SQL / MySQL, REST APIs
+- HTML, CSS, JavaScript, ReactJS (basics) 
+- Python, C++, MATLAB
+- Git and GitHub, Postman, Eclipse, VS Code
+
+## Background
+
+- B.E. Biomedical Engineering, Paavai Engineering College (2022 to 2026)
+- International Inbound Mobility Programme (EduTourism @ UMPSA 2024), Universiti Malaysia Pahang Al-Sultan Abdullah, Malaysia: internship with hands-on training
+- AI-ML virtual internship (AICTE EduSkills and Google for Developers)
+- Hospital training at Apollo Hospitals, Chennai
+- Research: deep learning based detection of Amoebic Keratitis, published in IEEE Xplore
+
+## Languages
+
+English, Tamil, German (A1)
+
+## Connect with me
+
+LinkedIn: https://www.linkedin.com/in/abinayagovind15/
