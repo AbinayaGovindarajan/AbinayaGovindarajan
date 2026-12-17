@@ -1,6 +1,6 @@
 # Hi, I am Abinaya
 
-I am a Biomedical Engineering graduate learning Java full stack development at FITA Academy. I like building things that connect healthcare and software, and I am looking for an entry-level role in software development, including health-tech.
+I am a Biomedical Engineering graduate with Java full stack development training from FITA Academy (2026). I like building things that connect healthcare and software, and I am looking for an entry-level role in software development, including health-tech.
 
 ## What I am working on
 
